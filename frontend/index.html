@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Notes App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Notes App</h2>
+
+        <input type="hidden" id="id">
+
+        <input type="text" id="judul" placeholder="Judul catatan">
+        <textarea id="isi" placeholder="Isi catatan"></textarea>
+
+        <button class="btn-primary" onclick="simpan()">Simpan</button>
+
+        <hr>
+
+        <!-- SEARCH -->
+        <input type="text" id="search" class="search-box" placeholder="Cari catatan..." onkeyup="searchNotes()">
+
+        <div id="list"></div>
+    </div>
+</body>
+
+</html>
